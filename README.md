@@ -20,9 +20,9 @@ keydrop/
 ├── css/
 │   └── style.css
 ├── img/
-│   ├── mouse.svg
-│   ├── headset.svg
-│   ├── keyboard.svg
+│   ├── mouse.webp
+│   ├── headset.webp
+│   ├── keyboard.webp
 │   └── og-image.png
 ├── favicon.ico
 ├── robots.txt
