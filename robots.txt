@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qlnodt.github.io/keydrop/sitemap.xml
