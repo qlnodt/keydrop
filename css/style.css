@@ -1,0 +1,241 @@
+/* style.css — власні стилі KeyDrop */
+/* Підключається після Bootstrap */
+
+:root {
+    --bs-body-bg: #F4F5F7;
+    --bs-body-color: #111827;
+    --bs-body-font-family: 'Inter', sans-serif;
+    --bs-border-radius: 10px;
+    --bs-border-color: #E5E7EB;
+    --bs-primary: #2563EB;
+    --bs-primary-rgb: 37, 99, 235;
+    --bs-link-color: #2563EB;
+    --bs-link-hover-color: #1D4ED8;
+
+    /* Власні токени (для елементів поза Bootstrap) */
+    --font-title: 'Jura', sans-serif;
+    --color-accent: #2563EB;
+    --color-muted: #4B5563;
+    --color-surface: #FFFFFF;
+}
+
+/* Шапка */
+
+.navbar {
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--bs-border-color);
+}
+
+.navbar-brand {
+    font-family: var(--font-title);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--bs-body-color) !important;
+    transition: color 0.25s ease-out;
+}
+
+.navbar-brand:hover {
+    color: var(--color-accent) !important;
+}
+
+.navbar-toggler {
+    border-color: var(--bs-border-color);
+}
+
+/* Перефарбовуємо бургер-іконку під темний колір теми */
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23111827' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.nav-link {
+    color: var(--bs-body-color) !important;
+    transition: color 0.25s ease-out;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+    color: var(--color-accent) !important;
+}
+
+/* Банер (Hero) */
+
+.hero {
+    background-color: var(--bs-body-bg);
+}
+
+.hero-eyebrow {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: var(--color-muted);
+    animation: fade-up 0.6s ease-out 0s both;
+}
+
+.hero-title {
+    font-family: var(--font-title);
+    font-size: clamp(2rem, 5vw, 48px);
+    line-height: 1.2;
+    max-width: 720px;
+    animation: fade-up 0.6s ease-out 0.15s both;
+}
+
+.hero-text {
+    color: var(--color-muted);
+    font-size: 18px;
+    max-width: 560px;
+    animation: fade-up 0.6s ease-out 0.3s both;
+}
+
+.hero .btn {
+    animation: fade-up 0.6s ease-out 0.45s both;
+}
+
+/* Заголовки секцій */
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-title);
+}
+
+.section-title {
+    font-size: 32px;
+}
+
+/* Картки каталогу */
+
+.card {
+    border-color: var(--bs-border-color);
+    border-radius: 10px;
+    transition: box-shadow 0.25s ease-out;
+}
+
+.card:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.10) !important;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-family: var(--font-title);
+}
+
+/* Таблиця доставки */
+
+.table-primary>*>* {
+    background-color: var(--color-accent);
+    color: #FFFFFF;
+}
+
+/* Форма замовлення */
+
+.order-form {
+    max-width: 720px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.25);
+}
+
+/* Кнопка — брендовий синій */
+
+.btn-primary {
+    --bs-btn-bg: #2563EB;
+    --bs-btn-border-color: #2563EB;
+    --bs-btn-hover-bg: #1D4ED8;
+    --bs-btn-hover-border-color: #1D4ED8;
+    --bs-btn-active-bg: #1E40AF;
+    border-radius: 24px;
+    font-weight: 700;
+    transition: background-color 0.25s ease-out, transform 0.25s ease-out;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+}
+
+/* Підвал */
+
+.site-footer {
+    background-color: #111827;
+    color: #D1D5DB;
+    margin-top: 64px;
+}
+
+.footer-logo {
+    font-family: var(--font-title);
+    font-size: 24px;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.footer-heading {
+    font-size: 13px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #FFFFFF;
+}
+
+.footer-text {
+    color: #9CA3AF;
+}
+
+.footer-link {
+    color: #9CA3AF;
+    text-decoration: none;
+    transition: color 0.2s ease-out;
+}
+
+.footer-link:hover {
+    color: #FFFFFF;
+}
+
+.copyright {
+    font-size: 13px;
+    color: #6B7280;
+}
+
+/* Анімація fade-up  */
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Малий екран (≤ 480px) */
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 32px;
+    }
+}
+
+/* Зменшення руху (accessibility) */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

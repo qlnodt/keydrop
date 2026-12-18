@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+    <rect width="300" height="200" rx="8" fill="#f0f0f0" stroke="#ccc" stroke-width="1"/>
+    <rect x="60" y="70" width="180" height="80" rx="6" fill="#555" stroke="#333" stroke-width="2"/>
+    <rect x="72" y="82" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="90" y="82" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="108" y="82" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="126" y="82" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="144" y="82" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="162" y="82" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="180" y="82" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="198" y="82" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="216" y="82" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="72" y="100" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="90" y="100" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="108" y="100" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="126" y="100" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="144" y="100" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="162" y="100" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="180" y="100" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="198" y="100" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="216" y="100" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="90" y="118" width="120" height="14" rx="2" fill="#777"/>
+    <rect x="72" y="118" width="14" height="14" rx="2" fill="#777"/>
+    <rect x="216" y="118" width="14" height="14" rx="2" fill="#777"/>
+    <text x="150" y="30" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#888">Keyboard</text>
+</svg>
